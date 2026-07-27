@@ -1,0 +1,38 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: lavenderblush;
+}
+nav{
+    background-color: tomato;
+    padding: 20px;
+}
+.logo{
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 40px;
+}
+a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+}
+.hero 
+{
+    margin-top: 120px;
+    text-align: center;
+}
+h1 
+{
+    color: pink;
+}
+button
+{
+    background-color: tomato;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
